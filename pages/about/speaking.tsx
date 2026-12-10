@@ -86,6 +86,11 @@ const recent: RecentTalk[] = [
         href: "/blog/from-vibe-coding-agentic-engineering-code-talks",
       },
       {
+        label: "Video",
+        href: "https://www.youtube.com/watch?v=TI9Z9XZA58M",
+        external: true,
+      },
+      {
         label: "Slides",
         href: "https://drublic.github.io/talk-agentic-sdlc/20.html",
         external: true,

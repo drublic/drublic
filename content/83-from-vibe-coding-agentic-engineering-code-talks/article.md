@@ -62,6 +62,24 @@ Next stop for this talk is a longer cut: the [Digitale Leute Summit](https://www
 
 What’s your rule for taking the keyboard back?
 
+## The Recording
+
+code.talks published the full 20 minutes from Stage 3:
+
+<div class="slide-deck">
+  <figure class="slide-deck__stage image--has-frame">
+    <iframe
+      class="slide-deck__frame"
+      src="https://www.youtube-nocookie.com/embed/TI9Z9XZA58M"
+      title="Video: From Vibe Coding to Agentic Engineering at code.talks 2026"
+      loading="lazy"
+      allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+      referrerpolicy="strict-origin-when-cross-origin"
+      allowfullscreen
+    ></iframe>
+  </figure>
+</div>
+
 ## The Slides
 
 The 20-minute cut from Stage 3:
