@@ -10,6 +10,12 @@ type ElsewhereItem = {
 
 const items: readonly ElsewhereItem[] = [
   {
+    title: "From Vibe Coding to Agentic Engineering: Designing the Modern SDLC",
+    href: "https://www.youtube.com/watch?v=YNpA90JVPf4",
+    venue: "Never Code Alone",
+    year: "2026",
+  },
+  {
     title: "CSS Naming Conventions: Less Rules, more Fun",
     href: "https://medium.com/@drublic/css-naming-conventions-less-rules-more-fun-12af220e949b",
     venue: "Medium",

@@ -238,6 +238,35 @@ const Podcasting = ({ initialWdPosts }: Props) => {
 
         <section
           className="container"
+          aria-labelledby="podcasting-guest-heading"
+        >
+          <SectionLabel>Guest appearances</SectionLabel>
+          <h2 id="podcasting-guest-heading">Me on Other Podcasts</h2>
+          <p>
+            Every now and then I get to be the guest instead of the host. On{" "}
+            <a href="https://www.youtube.com/@NeverCodeAlone">
+              Never Code Alone
+            </a>{" "}
+            I talked about moving from vibe coding to agentic engineering and
+            what a modern software development lifecycle looks like when agents
+            do a lot of the work. The episode is in German.
+          </p>
+
+          <div className="video-grid video-grid--single">
+            <div className="video-grid__item">
+              <iframe
+                loading="lazy"
+                src="https://www.youtube.com/embed/YNpA90JVPf4"
+                allow="accelerometer; autoplay; encrypted-media; gyroscope; picture-in-picture"
+                allowFullScreen
+                title="From Vibe Coding to Agentic Engineering: Designing the Modern SDLC, on Never Code Alone"
+              ></iframe>
+            </div>
+          </div>
+        </section>
+
+        <section
+          className="container"
           aria-labelledby="podcasting-special-heading"
         >
           <SectionLabel>Highlights</SectionLabel>

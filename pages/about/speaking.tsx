@@ -54,6 +54,19 @@ const upcoming: UpcomingTalk[] = [];
 
 const recent: RecentTalk[] = [
   {
+    event: "Never Code Alone",
+    eventHref: "https://www.youtube.com/@NeverCodeAlone",
+    meta: "9 Dec 2026 · Livestream · Guest · 107 min",
+    title: "From Vibe Coding to Agentic Engineering: Designing the Modern SDLC",
+    links: [
+      {
+        label: "Video",
+        href: "https://www.youtube.com/watch?v=YNpA90JVPf4",
+        external: true,
+      },
+    ],
+  },
+  {
     event: "Digitale Leute Summit",
     eventHref: "https://www.digitale-leute.de/summit/26/",
     meta: "17 Nov 2026 · Cologne · AI Deep Dive Day · 60 min",
